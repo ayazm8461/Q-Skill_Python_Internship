@@ -9,6 +9,7 @@ This repository contains all the tasks I completed during my Python Developer in
 | 1 | Data analysis and visualization with Pandas and Matplotlib | [Task_1_Pandas_matplotlib](Task_1_Pandas_matplotlib) |
 | 2 | House price prediction using Linear Regression | [Task_2_House_Price](Task_2_House_Price) |
 | 3 | Matrix Operations Tool using NumPy | [Task_3_Matrix_Operations_Tool](Task_3_Matrix_Operations_Tool) |
+| 4 | Voice-Activated Personal Assistant | [Task_4_Voice_Assistant](Task_4_Voice_Assistant) |
 
 ## About
 
