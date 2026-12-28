@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentiment Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Sentiment Analyzer</h1>
+    <p class="subtitle">Type some text and find out if it sounds positive, negative or neutral.</p>
+
+    <form method="POST" action="/">
+      <textarea name="text" rows="6" maxlength="5000"
+                placeholder="Type or paste your text here...">{{ text }}</textarea>
+      <button type="submit">Analyze</button>
+    </form>
+
+    {% if error %}
+      <p class="error">{{ error }}</p>
+    {% endif %}
+
+    {% if result %}
+      <section class="result">
+        <span class="badge {{ result.label|lower }}">{{ result.label }}</span>
+
+        <div class="score">
+          <h3>Polarity: {{ result.polarity }}</h3>
+          <p>-1 is very negative, 0 is neutral, +1 is very positive.</p>
+          <div class="track polarity-track">
+            <div class="marker" style="left: {{ ((result.polarity + 1) / 2 * 100)|round(1) }}%"></div>
+          </div>
+        </div>
+
+        <div class="score">
+          <h3>Subjectivity: {{ result.subjectivity }}</h3>
+          <p>0 is factual, 1 is personal opinion.</p>
+          <div class="track">
+            <div class="fill" style="width: {{ (result.subjectivity * 100)|round(1) }}%"></div>
+          </div>
+        </div>
+      </section>
+    {% endif %}
+  </main>
+</body>
+</html>

@@ -10,6 +10,8 @@ This repository contains all the tasks I completed during my Python Developer in
 | 2 | House price prediction using Linear Regression | [Task_2_House_Price](Task_2_House_Price) |
 | 3 | Matrix Operations Tool using NumPy | [Task_3_Matrix_Operations_Tool](Task_3_Matrix_Operations_Tool) |
 | 4 | Voice-Activated Personal Assistant | [Task_4_Voice_Assistant](Task_4_Voice_Assistant) |
+| 5 | Sentiment analysis web app using Flask and TextBlob | [Task_5_Sentiment_Analysis](Task_5_Sentiment_Analysis) |
+
 
 ## About
 
