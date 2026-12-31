@@ -1,0 +1,6 @@
+.env
+chat_history.json
+chat_history.json.tmp
+__pycache__/
+venv/
+.pytest_cache/
